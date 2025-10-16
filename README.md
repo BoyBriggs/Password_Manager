@@ -1,5 +1,5 @@
 # lockness
-Team Members: Noah R
+Team Members: Noah R, Jonah R, Scott, Miles H,
 
 wow i did it!
 
