@@ -1,0 +1,10 @@
+{
+    "java.project.sourcePaths": [
+        "viewfile"
+    ],
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "viewfile/json.jar",
+        "javafx-sdk-25.0.1/lib/**/*.jar"
+    ]
+}
