@@ -53,11 +53,58 @@ When you're ready to make this README your own, just edit this file and use the 
 
 Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
 
-## Name
-Choose a self-explaining name for your project.
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+
+# Project Lockness - Password Vault
+### Team: 
+Scott Schuster, Noah Reimer, Jonah Russell, Sam Brigham, Megan Wulf, Miles Heiss
+
+## Overview
+Project Lockness is a secure, JavaFX-based password vault designed to store, manage, and generate a user's passwords safely. The README summarizes the system's functional and non-functional requirements to guide development and testing.
+
+## Requirements Summary
+
+### Functional Requirements
+**Authentication**
+* **FN-IN-01:** Support account creation using a username and password.
+* **FN-IN-02:** Require successful login to access the password vault.
+
+**Account & Credential Management**
+* **FN-IN-03:** 
+  * Display filtered usernames after proper authentication.
+  * Provide a _Forgot Password_ recovery mechanism.
+  
+**Password Storage / Vault Management**
+* **FN-IN-04:** Allow users to **add**, **update**, and **delete** stored passwords.
+
+**Password Generation**
+* **FN-IN-05:** Provide a password generator with customizable criteria:
+  * Length
+  * Symbols
+  * Numbers
+  * Uppercase and lowercase letters
+
+**Security**
+* **FN-IN-06:** Encrypt the user's master password.
+
+### Non-Functional Requirements
+**User Experience**
+* **NFN-IN-01:** Interface must be intuitive and require little to no training.
+
+**Security**
+* **NFN-IN-02:** Passwords must never be stored in plaintext.
+
+**Availability & Performance**
+* **NFN-IN-03:** Application must allow access while offline.
+* **NFN-IN-04:** Provide **99.9% uptime**.
+* **NFN-IN-06:** Vault should open **within 5 seconds** of request.
+
+**Capacity**
+* **NFN-IN-05:** Should support storage of at least **100 credentials**.
+
+**Technology Standards**
+* **NFN-IN-07:** Application shall be built in **JavaFX** and follow general best-practice coding standards.
+
 
 ## Badges
 On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
