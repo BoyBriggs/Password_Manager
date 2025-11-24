@@ -1,5 +1,5 @@
 package com.lockness.ui;
-
+** Updated FileType **
 import com.lockness.utils.PasswordGenerator;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
