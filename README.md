@@ -2,6 +2,7 @@
 Team Members: Noah R, Jonah R, Scott, Miles H, Megan W, Samuel Brigham
 
 wow i did it!
+Individual Extra Credit
 
 ## Getting started
 
