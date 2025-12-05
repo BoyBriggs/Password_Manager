@@ -63,12 +63,18 @@ public class UserManager {
         currentUser = null;
     }
 
-    public boolean resetPassword(String username, String newPassword) {
+    public boolean resetPassword(String username, String currentPassword, String newPassword) {
         if (!users.containsKey(username)) {
             return false;
         }
-        users.get(username).resetPassword(newPassword);
-        return true;
+
+        try {
+            users.get(username).resetPassword(currentPassword, newPassword);
+            UserStorageManager.saveUsers(users);
+            return true;
+        } catch (IllegalArgumentException e) {
+            return false; // wrong current password
+        }
     }
 
     public User getUser(String username) {
