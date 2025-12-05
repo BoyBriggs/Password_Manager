@@ -454,6 +454,7 @@ public class Main extends Application {
                     currentUser.getEncryptionKey()
             );
 
+
             // Clear encryption key from vault
             vault.clear();
 
