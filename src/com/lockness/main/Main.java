@@ -422,7 +422,6 @@ public class Main extends Application {
 
         // Save vault to file
         saveVaultButton.setOnAction(e -> {
-            PasswordVault vault = PasswordVault.getVault(currentUser.getUsername());
             boolean success = JsonStorageManager.saveVaultToJson(
                     currentUser.getUsername(),
                     vault,
@@ -447,7 +446,6 @@ public class Main extends Application {
         // Logout
         logoutButton.setOnAction(e -> {
             // Save vault before logout
-            PasswordVault vault = PasswordVault.getVault(currentUser.getUsername());
             JsonStorageManager.saveVaultToJson(
                     currentUser.getUsername(),
                     vault,
