@@ -18,7 +18,11 @@ import javafx.scene.layout.*;
 import javafx.scene.image.Image;
 import javafx.scene.image.ImageView;
 import javafx.stage.Stage;
+
+import java.io.File;
+import java.io.InputStream;
 import java.util.List;
+
 
 public class Main extends Application {
 
@@ -41,34 +45,36 @@ public class Main extends Application {
         stage.show();
     }
 
+    //Welcome Screen is first screen that shows up when code runs
+    //Only shows lockness logo and "Start button"
     private void showWelcomeScreen(Stage stage) {
         VBox layout = new VBox(20);
         layout.setAlignment(Pos.CENTER);
-        layout.setStyle(DARK_THEME);
-        layout.setPrefSize(500, 400);
+        layout.setPrefSize(900, 500);
 
-        // Try to load logo
-        try {
-            ImageView logo = new ImageView(
-                    new Image(getClass().getResource("/images/LockNess_Team_Logo.jpg").toExternalForm())
-            );
-            logo.setFitWidth(250);
-            logo.setPreserveRatio(true);
-            layout.getChildren().add(logo);
-        } catch (Exception e) {
-            Label titleLabel = new Label("LockNess Password Vault");
-            titleLabel.setStyle("-fx-font-size: 28px; -fx-text-fill: white; -fx-font-weight: bold;");
-            layout.getChildren().add(titleLabel);
-        }
+        // Load the image from resources
+        Image bgImage = new Image(getClass().getResource("/images/LockNess_Team_Logo.jpg").toExternalForm());
+        BackgroundSize bgSize = new BackgroundSize(BackgroundSize.AUTO, BackgroundSize.AUTO, false, false, true, true);
+        BackgroundImage bg = new BackgroundImage(bgImage, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER, bgSize);
+        layout.setBackground(new Background(bg));
 
+        // Create the Start button
         Button startBtn = new Button("Start");
-        startBtn.setStyle("-fx-font-size: 18px; -fx-background-color: #238636; -fx-text-fill: white; -fx-background-radius: 8; -fx-padding: 12 40;");
+        startBtn.setStyle("-fx-font-size: 18px; -fx-background-color: #238636; " +
+                "-fx-text-fill: white; -fx-background-radius: 8; -fx-padding: 12 40;");
         startBtn.setOnAction(e -> showLoginScene(stage));
 
         layout.getChildren().add(startBtn);
-        stage.setScene(new Scene(layout, 500, 400));
+
+        Scene scene = new Scene(layout, 800, 800);
+        stage.setScene(scene);
+        stage.show();
     }
 
+
+    //Login screen appears after user selects start
+    //Login screen includes login "username" and "password"
+    //Login screen shows "create account" option
     private void showLoginScene(Stage stage) {
         VBox layout = new VBox(15);
         layout.setPadding(new Insets(40));
@@ -96,6 +102,9 @@ public class Main extends Application {
         Button createButton = new Button("Create Account");
         createButton.setStyle(SECONDARY_BUTTON_STYLE);
 
+        //Button backButton = new Button("Back");
+        //createButton.setStyle(SECONDARY_BUTTON_STYLE);
+
         layout.getChildren().addAll(
                 headerLabel,
                 new Label("Username:") {{ setStyle("-fx-text-fill: white;"); }},
@@ -105,6 +114,7 @@ public class Main extends Application {
                 errorLabel,
                 loginButton,
                 createButton
+
         );
 
         loginButton.setOnAction(e -> {
@@ -153,7 +163,7 @@ public class Main extends Application {
         Button deletePasswordButton = new Button("🗑️ Delete a Password");
         deletePasswordButton.setStyle(BUTTON_STYLE);
 
-        Button backButton = new Button("Back to Home");
+        Button backButton = new Button("Back");
         backButton.setStyle(SECONDARY_BUTTON_STYLE);
 
         updatePasswordButton.setOnAction(e -> showUpdatePasswordScene(stage));
@@ -185,7 +195,7 @@ public class Main extends Application {
         passwordField.setPromptText("Password");
 
         Button saveButton = new Button("Save Password");
-        Button backButton = new Button("Back to Home");
+        Button backButton = new Button("Back");
 
         saveButton.setOnAction(e -> {
             String website = websiteField.getText();
