@@ -3,7 +3,8 @@
 Scott Schuster, Noah Reimer, Jonah Russell, Sam Brigham, Megan Wulf, Miles Heiss
 
 ## Overview
-Project Lockness is a secure, JavaFX-based password vault designed to store, manage, and generate a user's passwords safely. The README summarizes the system's functional and non-functional requirements to guide development and testing.
+Project Lockness is a secure, JavaFX-based password vault designed to store, manage, and generate a user's passwords safely.
+This README summarizes the system's functional and non-functional requirements to guide development and testing.
 
 ## Requirements Summary
 
@@ -51,7 +52,8 @@ Project Lockness is a secure, JavaFX-based password vault designed to store, man
 ## Installation
 This program requires the installation of compatible versions of Java SDK and JavaFX. For example, if using Java JDK-21,
 use JavaFX-21 as well. If using JavaFX 25, then you will need Java JDK-23. If these do not match, an error similar to
-"Unsupported major.minor version 67.0" will display, and this is the most common error. 
+"Unsupported major.minor version 67.0" will display, and this is the most common error.
+Users must also load a JSON file, ie: "20231013" into the resources directory to have a place to start storing vault passwords.
 
 The Gitlab repository should have all files in the correct structure to just clone the directory and run the program.
 If you are unsure, or there is an issue, follow the project structure shown below in your choice of IDE:
@@ -97,7 +99,14 @@ LockNess/
 └── vault_data/                     ← (Created Once Run)
 
        ├── users.json                      
-       └── alice_vault.json                
+       └── "user"_vault.json                
 
 ## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+LockNess is a password vault for the everyday computer user. It allows users to store and manage their passwords securely
+and locally, without relying on a cloud-based service or paying monthly fees to a company. It allows users to have multiple
+vaults for multiple users, secure password uploads from JSON files, generate secure passwords, and to update and delete 
+passwords and usernames as they evolve. The LockNess password vault program is designed currently to be run locally. You can open it when you need to use a 
+password, or when you need to create and save a password and then close the program. It saves your usernames and passwords
+in a locally stored and encrypted JSON file. LockNess allows for multiple users with separate encrypted vaults. LockNess
+offers users the opportunity to generate random passwords according to their individual needs by having checkboxes for
+upper case, lower case, and special characters. It also allows you to change the length of the generated password. 
