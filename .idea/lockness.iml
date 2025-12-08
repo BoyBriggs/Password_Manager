@@ -13,5 +13,6 @@
     <orderEntry type="library" name="json-20231013" level="project" />
     <orderEntry type="library" name="lib3" level="application" />
     <orderEntry type="library" name="lib" level="project" />
+    <orderEntry type="library" name="javafx-sdk-25.0" level="application" />
   </component>
 </module>

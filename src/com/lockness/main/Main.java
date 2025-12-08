@@ -102,6 +102,11 @@ public class Main extends Application {
         Button createButton = new Button("Create Account");
         createButton.setStyle(SECONDARY_BUTTON_STYLE);
 
+        Image bgImage = new Image(getClass().getResource("/images/LockNess_Team_Logo.jpg").toExternalForm());
+        BackgroundSize bgSize = new BackgroundSize(BackgroundSize.AUTO, BackgroundSize.AUTO, false, false, true, true);
+        BackgroundImage bg = new BackgroundImage(bgImage, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER, bgSize);
+        layout.setBackground(new Background(bg));
+
         //Button backButton = new Button("Back");
         //createButton.setStyle(SECONDARY_BUTTON_STYLE);
 
@@ -175,6 +180,11 @@ public class Main extends Application {
 
         Scene scene = new Scene(layout, 500, 400);
         stage.setScene(scene);
+
+        Image bgImage = new Image(getClass().getResource("/images/LockNess_Team_Logo.jpg").toExternalForm());
+        BackgroundSize bgSize = new BackgroundSize(BackgroundSize.AUTO, BackgroundSize.AUTO, false, false, true, true);
+        BackgroundImage bg = new BackgroundImage(bgImage, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER, bgSize);
+        layout.setBackground(new Background(bg));
     }
 
     private void showAddPasswordScene(Stage stage) {
@@ -224,6 +234,11 @@ public class Main extends Application {
 
         Scene scene = new Scene(layout, 400, 400);
         stage.setScene(scene);
+
+        Image bgImage = new Image(getClass().getResource("/images/LockNess_Team_Logo.jpg").toExternalForm());
+        BackgroundSize bgSize = new BackgroundSize(BackgroundSize.AUTO, BackgroundSize.AUTO, false, false, true, true);
+        BackgroundImage bg = new BackgroundImage(bgImage, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER, bgSize);
+        layout.setBackground(new Background(bg));
     }
 
     private void showUpdatePasswordScene(Stage stage) {
@@ -294,8 +309,13 @@ public class Main extends Application {
                 new Label("New Password:") {{ setStyle("-fx-text-fill: white;"); }},
                 inputPassword, updateButton, successLabel, backButton);
 
-        Scene scene = new Scene(layout, 500, 450);
+        Scene scene = new Scene(layout, 450, 450);
         stage.setScene(scene);
+
+        Image bgImage = new Image(getClass().getResource("/images/LockNess_Team_Logo.jpg").toExternalForm());
+        BackgroundSize bgSize = new BackgroundSize(BackgroundSize.AUTO, BackgroundSize.AUTO, false, false, true, true);
+        BackgroundImage bg = new BackgroundImage(bgImage, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER, bgSize);
+        layout.setBackground(new Background(bg));
     }
 
     private void showDeletePasswordScene(Stage stage) {
@@ -367,6 +387,11 @@ public class Main extends Application {
 
         Scene scene = new Scene(layout, 500, 400);
         stage.setScene(scene);
+
+        Image bgImage = new Image(getClass().getResource("/images/LockNess_Team_Logo.jpg").toExternalForm());
+        BackgroundSize bgSize = new BackgroundSize(BackgroundSize.AUTO, BackgroundSize.AUTO, false, false, true, true);
+        BackgroundImage bg = new BackgroundImage(bgImage, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER, bgSize);
+        layout.setBackground(new Background(bg));
     }
 
     private void showHomeScene(Stage stage) {
@@ -475,8 +500,13 @@ public class Main extends Application {
                 passwordEditorButton, importButton,
                 saveVaultButton, logoutButton);
 
-        Scene scene = new Scene(layout, 500, 650);
+        Scene scene = new Scene(layout, 650, 650);
         stage.setScene(scene);
+
+        Image bgImage = new Image(getClass().getResource("/images/LockNess_Team_Logo.jpg").toExternalForm());
+        BackgroundSize bgSize = new BackgroundSize(BackgroundSize.AUTO, BackgroundSize.AUTO, false, false, true, true);
+        BackgroundImage bg = new BackgroundImage(bgImage, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER, bgSize);
+        layout.setBackground(new Background(bg));
     }
 
     private void showPasswordGeneratorScene(Stage stage) {
@@ -491,6 +521,11 @@ public class Main extends Application {
 
         Scene scene = new Scene(passwordGenUI, 400, 500);
         stage.setScene(scene);
+
+        Image bgImage = new Image(getClass().getResource("/images/LockNess_Team_Logo.jpg").toExternalForm());
+        BackgroundSize bgSize = new BackgroundSize(BackgroundSize.AUTO, BackgroundSize.AUTO, false, false, true, true);
+        BackgroundImage bg = new BackgroundImage(bgImage, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER, bgSize);
+        layout.setBackground(new Background(bg));
     }
 
     private void showCreateScene(Stage stage) {
@@ -564,7 +599,12 @@ public class Main extends Application {
 
         backButton.setOnAction(e -> showLoginScene(stage));
 
-        stage.setScene(new Scene(layout, 500, 450));
+        stage.setScene(new Scene(layout, 450, 450));
+
+        Image bgImage = new Image(getClass().getResource("/images/LockNess_Team_Logo.jpg").toExternalForm());
+        BackgroundSize bgSize = new BackgroundSize(BackgroundSize.AUTO, BackgroundSize.AUTO, false, false, true, true);
+        BackgroundImage bg = new BackgroundImage(bgImage, BackgroundRepeat.NO_REPEAT, BackgroundRepeat.NO_REPEAT, BackgroundPosition.CENTER, bgSize);
+        layout.setBackground(new Background(bg));
     }
 
     /**
